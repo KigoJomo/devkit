@@ -48,7 +48,7 @@ export const tools: Tool[] = [
     id: 'git-reference',
     name: 'Git Reference',
     description:
-      'Comprehensive Git command reference with SSH setup guides and GitHub CLI workflows',
+      'Beginner-friendly Git setup on Windows, your first push, and everyday command references',
     href: '/git',
     category: 'Development',
     tags: [
