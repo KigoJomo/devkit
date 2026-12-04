@@ -36,9 +36,9 @@ const Tabs: FC<TabsProps> = ({ tabs, className = '' }) => {
 
   return (
     <div
-      className={`w-full p-4 rounded-xl bg-background-dark flex flex-col gap-2 ${className}`}>
+      className={`w-full min-w-0 p-4 rounded-xl bg-background-dark flex flex-col gap-2 ${className}`}>
       {/* titles */}
-      <div className="px-0.5 flex gap-0 border-b border-foreground-light/20">
+      <div className="px-0.5 flex flex-wrap gap-0 border-b border-foreground-light/20">
         {tabs.map((tab, index) => (
           <button
             key={index}
@@ -58,7 +58,7 @@ const Tabs: FC<TabsProps> = ({ tabs, className = '' }) => {
       </div>
 
       {/* content */}
-      <div className="w-full">
+      <div className="w-full min-w-0">
         {typeof activeTab?.content === 'string' ? (
           <pre className="whitespace-pre-wrap break-words text-sm">
             {activeTab.content}

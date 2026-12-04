@@ -114,11 +114,14 @@ pbcopy < ~/.ssh/id_ed25519.pub
 # Copy public key to clipboard (Linux)
 xclip -selection clipboard < ~/.ssh/id_ed25519.pub
 
-# Copy public key to clipboard (Windows)
-clip < ~/.ssh/id_ed25519.pub
-
 # Or display the key to copy manually
 cat ~/.ssh/id_ed25519.pub
+\`\`\`
+
+_**Windows (PowerShell)**_
+\`\`\`powershell
+# Copy only the public key, never the private key
+Get-Content "$HOME/.ssh/id_ed25519.pub" | Set-Clipboard
 \`\`\`
 
 1. Go to GitHub → Settings → SSH and GPG keys
